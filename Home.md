@@ -1,4 +1,4 @@
-# oj
+# 💡 oj
 
 内核部分采用: [JudgeServer](https://github.com/QingdaoU/JudgeServer) 
 
@@ -74,34 +74,15 @@ print a + b
 
 ## 各语言编译命令
 
-```shell
-# c | c++
-gcc -o ./main.c
-gcc -o ./main.cpp
-# java
-javac ./main.java
-
-# python 无需编译，直接运行
-python main.py
-```
+参考：[语言配置](https://github.com/QingdaoU/JudgeServer/blob/master/client/Python/languages.py)
 
 
-
-# NKUOJ开发团队
+# 👾 NKUOJ开发团队
 
 ## 主要成员
+| v1 |[Freezind](https://github.com/Freezind)| [Gorgear](https://github.com/cctv1005s) | lbx | | |
+| --------- | --------- | --------- | --------- | --------- | --------- | 
+| v2 | lbx | yh | wyh | lbq | [Gorgear](https://github.com/cctv1005s)|
 
-### v1
 
-- [Freezind](https://github.com/Freezind)
-- [Gorgear](https://github.com/cctv1005s)
-- 李博学
-
-### v2
-
-- 李博学
-- 严骅
-- 王宇航
-- 赖柏琦
-- [Gorgear](https://github.com/cctv1005s)
 
